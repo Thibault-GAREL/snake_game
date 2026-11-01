@@ -26,45 +26,21 @@ A complete **XAI (Explainable AI) report** was written across these projects, an
 ---
 
 ## ⚙️ Features
-  🎮 Playable Snake game with smooth movement on a **16×12 grid** (800×600 px, 50×50 cells)  
 
-  🍎 Food spawning and snake growth on every eat  
-
-  🟩 Detailed snake rendering: **head** (with eyes), **body** (with corner joints), and **tail** — all direction-aware  
-
-  📏 **8 wall-distance functions** (N, S, E, W, NE, NW, SE, SW) — also detect body collisions on the same axis  
-
-  🍏 **8 food-distance functions** (N, S, E, W, NE, NW, SE, SW) — return 0 if food is not on that axis  
-
-  🤖 `player` flag to switch between **human control** (arrow keys) and **random agent** mode  
-
-  👁️ `show` flag to toggle **rendering on/off** — useful for headless AI training  
-
-  🛠️ `info` flag to **print all 16 distances** to the console each step  
-
-  ⏱️ `stop_iteration` to cap the number of game steps (default: **100**)  
-
-  🖼️ Optional `draw_checkerboard()` for grid debugging  
+- Playable Snake game with smooth movement on a **16×12 grid** (800×600 px, 50×50 cells)
+- Food spawning and snake growth on every eat
+- Detailed snake rendering: **head** (with eyes), **body** (with corner joints), and **tail**: all direction-aware
+- **8 wall-distance functions** (N, S, E, W, NE, NW, SE, SW), also detect body collisions on the same axis
+- **8 food-distance functions** (N, S, E, W, NE, NW, SE, SW), return 0 if food is not on that axis
+- `player` flag to switch between **human control** (arrow keys) and **random agent** mode
+- `show` flag to toggle **rendering on/off**: useful for headless AI training
+- `info` flag to **print all 16 distances** to the console each step
+- `stop_iteration` to cap the number of game steps (default: **100**)
+- Optional `draw_checkerboard()` for grid debugging
 
 ---
 
-## ⚙️ How it works
-
-  🕹️ In **player mode**, control the snake with arrow keys (UP, DOWN, LEFT, RIGHT). A direction reversal is blocked.  
-
-  🤖 In **random agent mode**, a random action is sampled each frame from `{0, 1, 2, 3}` (UP, RIGHT, DOWN, LEFT).  
-
-  🍎 When the head reaches the food tile, the snake grows by 1 segment and a new food is spawned on a free cell.  
-
-  💥 The game ends on wall collision, self-collision, or when `stop_iteration` is reached.  
-
-  📊 Each frame, the 16 distance functions can be called to build an observation vector for an AI agent.  
-
-  👁️ Set `show = False` to run the game **without a window** — useful when calling `snake.py` from an external training loop.  
-
----
-
-## 🗺️ Schema
+## 🗺️ How it works
 
 The environment is built around two **dataclasses** and one **manager class**:
 
