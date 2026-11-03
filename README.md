@@ -18,10 +18,10 @@ This project is a **classic Snake game** built with **Pygame** on an 800×600 gr
 You can play manually, or switch to an **automatic random agent** mode via a simple flag.  
 
 The game also exposes **16 distance functions** (walls + food, in all 8 directions) that serve as the observation space for **AI agents**.  
-This codebase was used as the environment for multiple **Reinforcement Learning** projects:
-[Snake AI - DT](https://github.com/Thibault-GAREL/AI_snake_decision_tree_version), [Snake AI - GA](https://github.com/Thibault-GAREL/AI_snake_genetic_version), [Snake AI - DQL](https://github.com/Thibault-GAREL/AI_snake_DQN_version) and [Snake AI - PPO](https://github.com/Thibault-GAREL/AI_snake_PPO_version).  
+This codebase was used as the environment for **5 Snake AI agents**:
+[Snake AI - GA (NEAT)](https://github.com/Thibault-GAREL/AI_snake_genetic_version), [Snake AI - DT](https://github.com/Thibault-GAREL/AI_snake_decision_tree_version), [Snake AI - DQL](https://github.com/Thibault-GAREL/AI_snake_DQN_version), [Snake AI - PPO](https://github.com/Thibault-GAREL/AI_snake_PPO_version) and [Snake AI - World Model](https://github.com/Thibault-GAREL/AI_snake_world_model_version).  
 
-A complete **XAI (Explainable AI) report** was written across these projects, analyzing and explaining the decision-making of each agent. 📄
+A complete **XAI (Explainable AI) report** was written across the first four projects, analyzing and explaining the decision-making of each agent. 📄
 
 ---
 
